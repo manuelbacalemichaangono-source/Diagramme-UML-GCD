@@ -1,4 +1,4 @@
- Diagrammes d'activités – Gestion du cycle doctoral (CEDoc)
+ Diagrammes UML – Gestion du cycle doctoral (CEDoc)
 
 Ce dépôt contient les diagrammes d'activités UML de la gestion du cycle doctoral :    inscription et réinscription.
 
